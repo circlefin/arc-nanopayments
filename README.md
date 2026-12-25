@@ -165,6 +165,7 @@ BUYER_PRIVATE_KEY=0xYourBuyerPrivateKey
 | `SUPABASE_SERVICE_ROLE_KEY` | Server-side | Supabase service-role key, used to record payment events and withdrawals. |
 | `SELLER_ADDRESS` | Server-side | EVM wallet address for receiving USDC payments. |
 | `SELLER_PRIVATE_KEY` | Server-side | Seller wallet private key, used for Gateway balance queries and withdrawals. |
+| `ARC_TESTNET_RPC_URL` | Agent and server | Optional. Defaults to `https://rpc.testnet.arc.io`. |
 | `BUYER_ADDRESS` | Agent | Buyer wallet address for making payments. |
 | `BUYER_PRIVATE_KEY` | Agent | Buyer wallet private key for signing payment authorizations. |
 | `OPENAI_API_KEY` | Agent | *(Optional)* OpenAI API key. If omitted, the agent runs in mock mode with scripted tool calls. |
